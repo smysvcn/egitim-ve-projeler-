@@ -7,29 +7,20 @@ Bu depoda ABRA Yazılım Birimi Python eğitimi kapsamında yaptığım dört pr
 ### 1. Proje 1: Kümelerle Temel İşlemler (`proje1/`)
 * `girdi.json` dosyasından iki kümeyi okuyup birleşim, kesişim, fark, simetrik fark, alt küme ve ayrık küme işlemlerini yapıyor.
 * Her işlemin süresini ölçüp tüm sonuçları `sonuc.json` dosyasına kaydediyor.
-* **Çalıştırmak için:**
-  ```bash
- cd proje1
- python kume_islemleri.py
-  
-3. Proje 3: Metin Analizi, Kelime Arama ve Değiştirme (proje3/)
-Metni kullanıcıdan veya giris.txt dosyasından alıp toplam kelime sayısını, en sık kullanılan kelimeyi, cümle sayısını ve ortalama kelime uzunluğunu hesaplıyor.
+* Çalıştırmak için: `cd proje1` sonra `python kume_islemleri.py`
 
-Metin içinde kelime arama ve isteğe bağlı kelime değiştirme yapıyor.
+### 2. Proje 2: ZeroMQ ve PyQt5 Kütüphane Yönetim Sistemi (`proje2/`)
+* ZeroMQ (REQ-REP) ve PyQt5 kullanarak istemci-sunucu mantığıyla çalışan bir kütüphane uygulaması yaptım.
+* Arayüz üzerinden kitap listeleme, arama, yeni kitap ekleme, ödünç alma ve iade etme işlemleri yapılabiliyor; tüm veriler `ornek.json` dosyasında tutulup güncelleniyor.
+* Gerekli kütüphaneler: `pip install pyzmq PyQt5`
+* Çalıştırmak için: `cd proje2` sonra `python sunucu.py` (ayrı bir terminalde `python istemci.py`)
 
-Değişen metni guncel_metin.txt dosyasına, analiz sonuçlarını ve işlem sürelerini operation_report.txt dosyasına yazıyor.
+### 3. Proje 3: Metin Analizi, Kelime Arama ve Değiştirme (`proje3/`)
+* `giris.txt` dosyasından veya kullanıcıdan metni alıp toplam kelimeyi, en sık geçen kelimeyi, cümle sayısını ve ortalama kelime uzunluğunu buluyor.
+* Metinde istenen kelimeyi arayıp değiştiriyor; güncel metni `guncel_metin.txt` dosyasına, analiz ve süre sonuçlarını `operation_report.txt` dosyasına yazıyor.
+* Çalıştırmak için: `cd proje3` sonra `python metin_analizi.py`
 
-Çalıştırmak için:
-cd proje3
-python metin_analizi.py
-
- 4. Proje 4: Atbash Metin Şifreleme ve Çözme (proje4/)
-29 harfli Türk alfabesine göre metin dosyalarını şifreleyip tekrar çözen bir program yazdım.
-
-Büyük-küçük harfleri, boşlukları ve noktalama işaretlerini bozmadan giris.txt dosyasını şifreleyip sifreli.txt oluşturuyor, çözerken de cozulen.txt dosyasını kaydediyor.
-
-İşlem sürelerini rapor.txt dosyasına yazıyor ve doğrulama seçeneğiyle metnin birebir aynı kalıp kalmadığını kontrol ediyor.
-
-Çalıştırmak için:
-cd proje4
-python atbash_sifreleme.py
+### 4. Proje 4: Atbash Metin Şifreleme ve Çözme (`proje4/`)
+* 29 harfli Türk alfabesini tersten eşleştirerek metin dosyalarını şifreleyip tekrar çözüyor.
+* `giris.txt` dosyasını şifreleyip `sifreli.txt` olarak, çözerken de `cozulen.txt` olarak kaydediyor; işlem sürelerini `rapor.txt` dosyasına yazıp doğrulama yapıyor.
+* Çalıştırmak için: `cd proje4` sonra `python atbash_sifreleme.py`
