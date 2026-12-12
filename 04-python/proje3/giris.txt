@@ -1,0 +1,3 @@
+Bu hafta Teknofest takımı için yapmamız gereken dört proje vardı. Bu dört proje için Python, PyQt5 ve ZeroMQ eğitimlerimiz vardı.
+Python eğitimlerini tamamladıktan sonra bu dört projeyi de Python diliyle yazmamız istendi. 
+ Python diğer dillere göre daha sade ve anlaşılır. 

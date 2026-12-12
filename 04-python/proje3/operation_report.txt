@@ -1,0 +1,15 @@
+METİN ANALİZİ VE İŞLEM RAPORU
+----------------------------------
+Toplam Kelime Sayısı: 40
+En Sık Kullanılan Kelime: python (4 kez)
+Cümle Sayısı: 4
+Ortalama Kelime Uzunluğu: 5.67
+Analiz Süresi: 9.100000170292333e-05 saniye
+----------------------------------
+Aranan Kelime: python
+Eşleşme Sayısı: 4
+Arama Süresi: 5.099998816149309e-06 saniye
+Değiştirme Yapıldı mı?: Evet
+Yeni Kelime: C++
+Değiştirilen Kelime Sayısı: 4
+Değiştirme Süresi: 0.0010129000002052635 saniye

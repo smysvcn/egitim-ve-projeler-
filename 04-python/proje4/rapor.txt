@@ -1,0 +1,2 @@
+İşlem: Şifreleme | Giriş: giris.txt | Çıkış: sifreli.txt | Süre: 4.930000068270601e-05 sn
+İşlem: Çözme | Giriş: sifreli.txt | Çıkış: cozulen.txt | Süre: 4.239999907440506e-05 sn

@@ -1,0 +1,1 @@
+Bu hafta Teknofest takımı için yapmamız gereken dört proje vardı. Bu dört proje için C++, PyQt5 ve ZeroMQ eğitimlerimiz vardı. C++ eğitimlerini tamamladıktan sonra bu dört projeyi de C++ diliyle yazmamız istendi. C++ diğer dillere göre daha sade ve anlaşılır.
