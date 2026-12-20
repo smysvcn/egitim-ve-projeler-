@@ -22,14 +22,14 @@ STM32 NUCLEO-C031C6 kartı, potansiyometre, servo motor ve I²C LCD ile Wokwi ü
 ## Dosyalar
 - `sketch.ino`: kaynak kod
 - `diagram.json`: devre bağlantıları
-- `wokwi-logic (19).vcd`: Logic Analyzer kaydı
+- `wokwi-logic.vcd`: Logic Analyzer kaydı
 - `wokwi_gomulu.png`: devre şeması ve LCD çıktısı
 - `uart_gomulu.png`: UART çözümleme görüntüsü
 
 ## UART doğrulaması
-VCD kaydı çevrim içi Logic Analyzer'da açılmış, UART çözücüsü (D0, 9600, 8N1) ile "Program basladi" mesajı doğrulanmıştır. Çözülen baytlar `50 72 6F 67 72 61 6D 20 62 61 73 6C 61 64 69 0D 0A` şeklindedir.
+VCD kaydı çevrim içi Logic Analyzer'da açılmış, UART çözücüsü (D0, 9600, 8N1) ile "Program basladi" mesajı doğrulanmıştır. Hat boştayken 1'dir, start biti 0'dır, 8 veri biti en düşük bit önce gönderilir, stop biti 1'dir.
 
-UART çerçevesi:
-- Hat boştayken lojik 1'dedir.
-- Start biti 0'dır.
-- 8 veri biti, en düşük bit önce olacak şekilde
+## Görüntüler
+![Devre şeması](wokwi_gomulu.png)
+
+![UART çözümleme](uart_gomulu.png)
