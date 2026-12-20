@@ -34,4 +34,4 @@ VCD kaydı çevrim içi Logic Analyzer'da açılmış, UART çözücüsü (D0, 9
 ## Görüntüler
 ![Devre şeması](wokwi_gomulu.png)
 
-![UART
+![UART çözümleme](uart_gomulu.png)
