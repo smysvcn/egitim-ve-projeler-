@@ -1,4 +1,4 @@
-**Simülasyon:** https://wokwi.com/projects/483959577829322753
+
 
 # STM32 ile Servo Motor Açı Kontrolü ve UART Analizi
 
